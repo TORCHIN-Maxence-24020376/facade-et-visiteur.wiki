@@ -8,7 +8,12 @@ Le Visiteur est défini avec une interface qui contiendra une méthode `visit(..
 ### Exemple de schéma :
 > ![Visitor](https://github.com/user-attachments/assets/9bb63592-ddbd-4082-a855-afd29d9f93dd)
 
-
-
 ## Exemple d'utilisation
+Pour illustrer tout ça, nous allons vous faire part d'un exemple codé entièrement en Java et non en pseudo code.
 
+Pour notre exemple, nous allons donc partir sur une implémentation typique d'une hiérarchie d'objets qui représentera des expressions mathématiques comme des additions ou encore des multiplications. Nous utiliserons par la suite le Visiteur pour définir deux traitements différents, ces deux traitements seront pour cet exemple :
+* Un visiteur qui évalue l’expression ;
+* Un visiteur qui génère une chaîne lisible ;
+
+
+### `insérer le reste de l'exemple & les codes`
