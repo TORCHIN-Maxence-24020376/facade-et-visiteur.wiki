@@ -3,4 +3,5 @@
 =='''Sommaire'''==
 #[[Introduction]]
 #[[Le design pattern : Façade]]
+##Introduction au design pattern
 #[[Le design pattern : Visiteur]]
