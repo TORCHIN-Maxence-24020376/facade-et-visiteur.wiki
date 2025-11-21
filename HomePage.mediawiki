@@ -1,4 +1,0 @@
-= Les design patterns (Façade & Visiteur) =
-
-=='''Sommaire'''==
-#[[Introduction]]
