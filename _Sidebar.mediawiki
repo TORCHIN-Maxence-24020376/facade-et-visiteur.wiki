@@ -6,3 +6,4 @@
 #*[https://github.com/TORCHIN-Maxence-24020376/facade-et-visiteur/wiki/Le-design-pattern-%3A-Façade#user-content-introduction-au-design-pattern Introduction au design pattern]
 #[[Le design pattern : Visiteur]]
 #*[https://github.com/TORCHIN-Maxence-24020376/facade-et-visiteur/wiki/Le-design-pattern-%3A-Visiteur#user-content-introduction-au-design-pattern Introduction au design pattern]
+#*[https://github.com/TORCHIN-Maxence-24020376/facade-et-visiteur/wiki/Le-design-pattern-:-Visiteur#user-content-exemple-dutilisation Exemple d'utilisation]
