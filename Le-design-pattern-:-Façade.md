@@ -14,7 +14,7 @@ La Façade est généralement définie comme une classe qui instancie ou reçoit
 <img width="800" height="400" alt="image" src="https://github.com/user-attachments/assets/0d66deb2-510b-451b-a2a6-138be61df6f7" />
 
 # Avantages et inconvénients de son utilisation
-| Avantage | Inconvénient |
+| Avantages | Inconvénients |
 | - | - | 
 | - Simplifie l'utilisation du système (interface claire et compacte) | - Peut devenir une classe « dieu » de l’application si elle a trop de responsabilités| 
 | - Réduit le couplage entre client et sous-systèmes | - Inciter à masquer trop de logique, donc débogage difficile car on ne sait pas d’où vient le problème exactement| 
