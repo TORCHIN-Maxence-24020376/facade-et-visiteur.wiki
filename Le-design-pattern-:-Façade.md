@@ -13,7 +13,45 @@ La Façade est généralement définie comme une classe qui instancie ou reçoit
 <img width="800" height="400" alt="image" src="https://github.com/user-attachments/assets/0d66deb2-510b-451b-a2a6-138be61df6f7" />
 
 ## Exemple d'utilisation 
-`Insérer l'exemple`
+```Java
+
+class Moteur {
+    public void demarrer() { System.out.println("Moteur démarré"); }
+    public void arreter()  { System.out.println("Moteur arrêté"); }
+}
+
+class Transmission {
+    public void engager()   { System.out.println("Transmission engagée"); }
+    public void desengager(){ System.out.println("Transmission désengagée"); }
+}
+
+class Freins {
+    public void activer()   { System.out.println("Freins activés"); }
+    public void relacher()  { System.out.println("Freins relâchés"); }
+}
+
+
+class VoitureFacade {
+    private Moteur moteur     = new Moteur();
+    private Transmission trans = new Transmission();
+    private Freins freins     = new Freins();
+
+    public void demarrerVoiture() {
+        moteur.demarrer();
+        trans.engager();
+        freins.relacher();
+        System.out.println("Voiture démarrée — prêt à rouler.");
+    }
+
+    public void arreterVoiture() {
+        freins.activer();
+        trans.desengager();
+        moteur.arreter();
+        System.out.println("Voiture arrêtée.");
+    }
+}
+```
+
 
 # Avantages et inconvénients de son utilisation
 | Avantages | Inconvénients |
