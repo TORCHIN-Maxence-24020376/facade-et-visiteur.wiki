@@ -2,6 +2,7 @@
 <img width="1280" height="168" alt="1712880936045" src="https://github.com/user-attachments/assets/e7327c58-aa34-4594-b8b4-4b8f07cf1233" />
 =='''Sommaire'''==
 #[[Introduction]]
+#*[https://github.com/TORCHIN-Maxence-24020376/facade-et-visiteur/wiki/Introduction#contexte Contexte]
 #[[Le design pattern : Façade]]
 #*[https://github.com/TORCHIN-Maxence-24020376/facade-et-visiteur/wiki/Le-design-pattern-%3A-Façade#user-content-introduction-au-design-pattern Introduction au design pattern]
 #*[https://github.com/TORCHIN-Maxence-24020376/facade-et-visiteur/wiki/Le-design-pattern-%3A-Fa%C3%A7ade#principe Principe]
