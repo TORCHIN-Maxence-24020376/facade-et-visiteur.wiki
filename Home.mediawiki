@@ -3,6 +3,7 @@
 =='''Sommaire'''==
 #[[Introduction]]
 #*[https://github.com/TORCHIN-Maxence-24020376/facade-et-visiteur/wiki/Introduction#contexte Contexte]
+#*[https://github.com/TORCHIN-Maxence-24020376/facade-et-visiteur/wiki/Introduction#comparaison-des-2-design-patterns Comparaison des 2 design patterns]
 #[[Le design pattern : Façade]]
 #*[https://github.com/TORCHIN-Maxence-24020376/facade-et-visiteur/wiki/Le-design-pattern-%3A-Façade#user-content-introduction-au-design-pattern Introduction au design pattern]
 #*[https://github.com/TORCHIN-Maxence-24020376/facade-et-visiteur/wiki/Le-design-pattern-%3A-Fa%C3%A7ade#principe Principe]
