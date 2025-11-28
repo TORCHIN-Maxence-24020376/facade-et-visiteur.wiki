@@ -6,3 +6,5 @@ Pour ce travail d'APP, nous avons dû travailler sur 2 design patterns, les Faç
 * RATIA Karmen
 * RIBBE Jules
 * TORCHIN Maxence
+
+## Comparaison des 2 design patterns
