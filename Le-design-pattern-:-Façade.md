@@ -13,6 +13,8 @@ La Façade est généralement définie comme une classe qui instancie ou reçoit
 
 <img width="800" height="400" alt="image" src="https://github.com/user-attachments/assets/0d66deb2-510b-451b-a2a6-138be61df6f7" />
 
+# Exemple d'utilisation 
+
 # Avantages et inconvénients de son utilisation
 | Avantages | Inconvénients |
 | - | - | 
