@@ -9,8 +9,17 @@ La Façade n’ajoute aucune nouvelle logique : elle regroupe simplement les app
 
 La Façade est généralement définie comme une classe qui instancie ou reçoit les composants internes du sous-système puis expose des méthodes simples qui réalisent des actions plus complexes en interne.
 
-# Schémas
+###  Schémas
 
 <img width="800" height="400" alt="image" src="https://github.com/user-attachments/assets/0d66deb2-510b-451b-a2a6-138be61df6f7" />
 
-
+# Avantages et inconvénients de son utilisation
+| Avantage | Inconvénient |
+| - | - | 
+| - Simplifie l'utilisation du système (interface claire et compacte) | - Peut devenir une classe « dieu » de l’application si elle a trop de responsabilités| 
+| - Réduit le couplage entre client et sous-systèmes | - Inciter à masquer trop de logique, donc débogage difficile car on ne sait pas d’où vient le problème exactement| 
+| - Réduit le couplage entre client et sous-systèmes| - Ne règle pas les problèmes du sous-système|
+| - Cloisonne la complexité interne | - Peut être un point central de dépendance s’il est mal conçu|
+| - Facilite la maintenance (les changements internes n’impactent pas le client)|  |
+| -  Améliore la lisibilité du code|  |
+| - Favorise une architecture en couches (pattern architectural) |  | 
