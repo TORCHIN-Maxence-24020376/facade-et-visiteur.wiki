@@ -208,7 +208,7 @@ public class Main
 > <img width="1658" height="500" alt="image" src="https://github.com/user-attachments/assets/0742b922-5b7f-4c80-9701-f6c09156e5a9" />
 
 # Avantages et inconvénients de son utilisation
-| Avantages | Inconvenients 
+| Avantages | Inconvenients |
 | - | - |
 | - | - |
 | - | - |
