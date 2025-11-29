@@ -15,8 +15,12 @@ Pour notre exemple, nous allons donc partir sur une implémentation typique d'un
 * Un visiteur qui évalue l’expression ;
 * Un visiteur qui génère une chaîne lisible ;
 
+```Java
 
-### `insérer le reste de l'exemple & les codes`
+
+
+```
+
 
 # Avantages et inconvénients de son utilisation
 | Avantages | Inconvenients 
