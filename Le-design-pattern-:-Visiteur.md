@@ -17,6 +17,9 @@ Pour notre exemple, nous allons donc partir sur une implémentation typique d'un
 
 **Note :** Chaque classe Java ci-dessous se trouve dans un `.java`. Nous vous conseillons également d'avoir une arborescence de ce type-là :
 
+> <img width="297" height="394" alt="image" src="https://github.com/user-attachments/assets/6e51b070-c2fd-4a97-924d-3127730fb45c" />
+
+
 ```Java
 
 
