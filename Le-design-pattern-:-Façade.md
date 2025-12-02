@@ -13,6 +13,11 @@ La Façade est généralement définie comme une classe qui instancie ou reçoit
 <img width="800" height="400" alt="image" src="https://github.com/user-attachments/assets/0d66deb2-510b-451b-a2a6-138be61df6f7" />
 
 ## Exemple d'utilisation 
+
+Les classes Moteur, Transmission, Freins constituent un sous-système chacune a ses propres méthodes, et pour démarrer ou arrêter la voiture, le client devrait appeler plusieurs méthodes dans le bon ordre.
+La classe VoitureFacade offre une interface simple: demarrerVoiture() et arreterVoiture()
+Le client n'a pas besoin de connaître la structure interne du sous-système: il utilise simplement la façade.
+
 ```Java
 
 class Moteur {
