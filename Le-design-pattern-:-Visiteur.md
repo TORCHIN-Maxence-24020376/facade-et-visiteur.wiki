@@ -207,8 +207,26 @@ public class Main
 ### Voici le schéma UML correspondant à l'exemple :
 > <img width="1658" height="500" alt="image" src="https://github.com/user-attachments/assets/0742b922-5b7f-4c80-9701-f6c09156e5a9" />
 
-# Avantages et inconvénients de son utilisation
-| Avantages | Inconvenients |
-| - | - |
-| - | - |
-| - | - |
+# Patron de conception Visiteur – Avantages / Inconvénients
+
+## Avantages
+
+| Avantage                                      | Explication                                                                                                  |
+|----------------------------------------------|--------------------------------------------------------------------------------------------------------------|
+| Séparation des responsabilités               | Les classes d’éléments gardent leur rôle structurel, la logique métier est déplacée dans les visiteurs.     |
+| Ajout simple de nouvelles opérations         | Pour un nouveau traitement (export, calcul, log…), on crée un nouveau Visitor sans modifier les éléments.   |
+| Centralisation de la logique métier          | Toute la logique liée à une opération donnée est située dans une seule classe de visiteur.                  |
+| Double dispatch                              | Le comportement dépend à la fois du type concret de l’élément et du type de visiteur (`visit(ElementX)`).   |
+| Réduction des `if` / `switch` / `instanceof` | Le mécanisme `accept(visitor)` + `visit(X)` remplace les tests de type dispersés dans le code.              |
+| Adapté aux structures complexes              | Très utile pour parcourir des arbres (AST, documents, scènes graphiques) avec plusieurs opérations possibles.|
+
+## Inconvénients
+
+| Inconvénient                                 | Explication                                                                                                         |
+|----------------------------------------------|---------------------------------------------------------------------------------------------------------------------|
+| Ajout d’un nouvel élément coûteux            | Ajouter une nouvelle classe d’élément impose de modifier **tous** les visiteurs existants (`visit(NouvelElement)`). |
+| Couplage fort visiteur ↔ éléments            | Chaque visiteur connaît tous les types d’éléments concrets, ce qui rigidifie l’architecture.                        |
+| Overkill pour les petits projets             | Le nombre d’interfaces/classes (Visitor, `accept`, etc.) ajoute de la complexité inutile sur de petits projets.     |
+| Encapsulation parfois affaiblie              | Le visiteur a souvent besoin d’accéder aux détails internes, obligeant à exposer des getters supplémentaires.       |
+| Mauvais si la hiérarchie évolue souvent      | Si l’on modifie fréquemment les types d’éléments, la maintenance de tous les visiteurs devient lourde.              |
+| Code verbeux / beaucoup de boilerplate       | Multiplication des méthodes `visit(X)` même quand elles sont presque vides ou très similaires.                      |
