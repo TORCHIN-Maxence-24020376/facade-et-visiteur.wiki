@@ -3,7 +3,6 @@
 =='''Sommaire'''==
 #[[Introduction]]
 #*[https://github.com/TORCHIN-Maxence-24020376/facade-et-visiteur/wiki/Introduction#contexte Contexte]
-#*[https://github.com/TORCHIN-Maxence-24020376/facade-et-visiteur/wiki/Introduction#comparaison-des-2-design-patterns Comparaison des 2 design patterns]
 #[[Le design pattern : Façade]]
 #*[https://github.com/TORCHIN-Maxence-24020376/facade-et-visiteur/wiki/Le-design-pattern-%3A-Façade#user-content-introduction-au-design-pattern Introduction au design pattern]
 #*[https://github.com/TORCHIN-Maxence-24020376/facade-et-visiteur/wiki/Le-design-pattern-%3A-Fa%C3%A7ade#principe Principe]
@@ -17,3 +16,9 @@
 #**[https://github.com/TORCHIN-Maxence-24020376/facade-et-visiteur/wiki/Le-design-pattern-:-Visiteur#voici-la-classe-dex%C3%A9cution-main- Classe d'exécution]
 #**[https://github.com/TORCHIN-Maxence-24020376/facade-et-visiteur/wiki/Le-design-pattern-:-Visiteur#voici-le-sch%C3%A9ma-uml-correspondant-%C3%A0-lexemple- Schéma UML de l'exemple]
 #*[https://github.com/TORCHIN-Maxence-24020376/facade-et-visiteur/wiki/Le-design-pattern-:-Visiteur#avantages-et-inconv%C3%A9nients-de-son-utilisation Avantages et inconvénients de son utilisation]
+#[[Pour bien comprendre]]
+#*[https://github.com/TORCHIN-Maxence-24020376/facade-et-visiteur/wiki/Pour-bien-comprendre/_edit#pour-finir--bien-comprendre-les-2-design-patterns Pour finir : bien comprendre les 2 Design Patterns]
+##* [https://github.com/TORCHIN-Maxence-24020376/facade-et-visiteur/wiki/Pour-bien-comprendre/_edit#comparaison-des-patrons-fa%C3%A7ade-et-visiteur Comparaison des patrons Façade et Visiteur]
+##* [https://github.com/TORCHIN-Maxence-24020376/facade-et-visiteur/wiki/Pour-bien-comprendre/_edit#faq--fa%C3%A7ade-et-visiteur FAQ : Façade et Visiteur]
+##** [https://github.com/TORCHIN-Maxence-24020376/facade-et-visiteur/wiki/Pour-bien-comprendre/_edit#1-questions-sur-la-fa%C3%A7ade 1. Questions sur la Façade]
+##**  [https://github.com/TORCHIN-Maxence-24020376/facade-et-visiteur/wiki/Pour-bien-comprendre/_edit#2-questions-sur-le-visiteur 2. Questions sur le Visiteur]
