@@ -3,7 +3,7 @@
 La Façade est un design pattern structurel qui fournit une interface simplifiée à un ensemble de classes ou à un sous-système complexe.
 L’objectif est de réduire la complexité apparente, d’éviter les dépendances dispersées et de permettre à un client d’utiliser un système via un point d’entrée unique, sans avoir à connaître tous ses composants internes.
 
-La Façade n’ajoute aucune nouvelle logique : elle regroupe simplement les appels vers les modules existants. Elle n’est donc pas un “god object” mais plutôt un orchestrateur léger. Ce pattern permet d’améliorer la lisibilité et de limiter les couplages, tout en conservant la liberté d’évolution du sous-système.
+La Façade n’ajoute aucune nouvelle logique : elle regroupe simplement les appels vers les modules existants. Elle n’est donc pas un [god object](https://en.wikipedia.org/wiki/God_object) mais plutôt un orchestrateur léger. Ce pattern permet d’améliorer la lisibilité et de limiter les couplages, tout en conservant la liberté d’évolution du sous-système.
 
 # Principe
 
