@@ -21,24 +21,24 @@
 
 ## FAQ : Façade et Visiteur 
 ### 1. Questions sur la Façade 
-❓ **Q1 : "Est-ce que la Façade m'interdit d'accéder aux classes internes ?"**
+ **Q1 : "Est-ce que la Façade m'interdit d'accéder aux classes internes ?"**
 
-💡 Réponse :
+ Réponse :
 Non, pas strictement. La Façade est un facilitateur, pas une prison.
 Son but est de fournir une interface simplifiée par défaut. Cependant, si un développeur a besoin d'une fonctionnalité très spécifique cachée au fond du système, il peut généralement contourner la façade et instancier les classes internes directement (sauf si on les a volontairement rendues `private` ou `package-protected`).
 __________________________________________________________________________________________________________________________________________________________
 
 
-❓ **Q2 : "En quoi la réduit-elle le couplage ?"**
+ **Q2 : "En quoi la réduit-elle le couplage ?"**
 
-💡 Réponse :
+ Réponse :
 Sans Façade, le code Client (ex: le Main) est lié à 10 classes différentes (`Moteur`, `Freins`, `Injecteurs`...).
 Avec la Façade, le Client n'est lié qu'à une seule classe (la Façade). Si on change le fonctionnement interne du moteur, on modifie uniquement la Façade, et le Client ne voit rien. C'est le principe de l'**encapsulation**.
 
 ### 2. Questions sur le Visiteur
-❓ **Q1 : "Pourquoi répéter return `visitor.visit(this);` dans chaque classe ? Ne peut-on pas factoriser ça ?"**
+ **Q1 : "Pourquoi répéter return `visitor.visit(this);` dans chaque classe ? Ne peut-on pas factoriser ça ?"**
 
-💡 Réponse technique :
+ Réponse technique :
 Non, c'est impossible, et c'est tout le secret du pattern !
 Même si le texte du code est identique, le sens du mot-clé `this` change pour le compilateur dans chaque classe.
 
@@ -48,9 +48,9 @@ Dans la classe `Addition`, `this` est de type `Addition`. Le compilateur lie don
 
 Si on déplaçait ce code dans une classe mère abstraite, `this` serait considéré comme une `Expression` générique, et le compilateur ne saurait pas quelle méthode `visit` spécifique appeler (ou appellerait `visit(Expression e)` si elle existait, ce qui n'est pas ce qu'on veut).
 __________________________________________________________________________________________________________________________________________________________
-❓**Q2 : "C'est quoi le 'Double Dispatch' ?"**
+**Q2 : "C'est quoi le 'Double Dispatch' ?"**
 
-💡 Réponse : C'est le mécanisme qui permet de trouver la bonne méthode à exécuter en deux étapes (d'où le "Double"). Prenons l'exemple de votre `EvalVisiteur` :
+ Réponse : C'est le mécanisme qui permet de trouver la bonne méthode à exécuter en deux étapes (d'où le "Double"). Prenons l'exemple de votre `EvalVisiteur` :
 
 Étape 1 : Le premier saut (`accept`)
 Quand on fait `expr.accept(eval)`, Java regarde le type réel de `expr`.
